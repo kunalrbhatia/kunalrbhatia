@@ -7,7 +7,7 @@ kunal@mumbai:~$ whoami
 
 # Kunal Rajan Bhatia
 
-I'm a frontend engineer with **15+ years** of experience shipping React at scale. Currently leading frontend work for Intuit's 1099 Tax Center at Persistent Systems — with a track record of architecting micro-frontends, OAuth2 integrations, browser extensions, and Slack apps for Bloomfire, GoTo, and beyond.
+I'm a frontend engineer with **15+ years** of experience shipping React at scale. Currently leading frontend work for Intuit at Persistent Systems — with a track record of architecting micro-frontends, OAuth2 integrations, browser extensions, and Slack apps for Bloomfire, GoTo, and beyond.
 
 ```bash
 location  :: Mumbai, IN
