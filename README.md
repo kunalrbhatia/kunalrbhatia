@@ -1,8 +1,12 @@
 <!-- ~/kunal — zsh — 120×32 -->
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00FFCC&center=true&vCenter=true&width=600&lines=kunal%40mumbai%3A~%24+whoami;project+lead+%40+persistent-intuit;15%2B+years+shipping+react+at+scale" />
+</p>
+
 
 ```
 kunal@mumbai:~$ whoami
-> senior frontend engineer · project lead
+> senior fullstack engineer · project lead
 ```
 
 # Kunal Rajan Bhatia
@@ -83,7 +87,7 @@ location   → Mumbai, IN
 ---
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=kunalrbhatia&color=00ffcc&style=flat-square&label=profile+views"/>
+  <img src="https://komarev.com/ghpvc/?username=kunalrbhatia&color=000000&style=flat-square&label=profile+views"/>
 </p>
 
 <!-- view_projects() →    download_resume.pdf    ./contact -->
