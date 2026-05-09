@@ -26,7 +26,7 @@ status    :: open to connect  ●
 ```js
 const stack = {
   languages  : ["JavaScript", "TypeScript", "PHP", "SQL"],
-  frontend   : ["React.js", "Next.js", "TailwindCSS", "Micro-frontends", "Browser Extensions", "Salesforce"],
+  frontend   : ["React.js", "Next.js", "TailwindCSS", "Micro-frontends", "Browser Extensions"],
   backend    : ["Node.js", "Express", "n8n"],
   databases  : ["PostgreSQL", "Supabase", "MongoDB", "MySQL", "Firebase"],
   devops     : ["Jenkins", "GitHub Actions", "Docker", "Oracle Cloud", "Nginx"],
