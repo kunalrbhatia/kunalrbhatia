@@ -26,11 +26,11 @@ status    :: open to connect  ●
 ```js
 const stack = {
   languages  : ["JavaScript", "TypeScript", "PHP", "SQL"],
-  frontend   : ["React.js", "Micro-frontends", "Browser Extensions", "Salesforce"],
+  frontend   : ["React.js", "Next.js", "TailwindCSS", "Micro-frontends", "Browser Extensions", "Salesforce"],
   backend    : ["Node.js", "Express", "n8n"],
-  databases  : ["PostgreSQL", "MongoDB", "MySQL", "Firebase"],
+  databases  : ["PostgreSQL", "Supabase", "MongoDB", "MySQL", "Firebase"],
   devops     : ["Jenkins", "GitHub Actions", "Docker", "Oracle Cloud", "Nginx"],
-  tools      : ["Windsurf", "Cursor", "Claude Desktop", "Splunk", "Supabase"],
+  tools      : ["Gemini AI", "Windsurf", "Cursor", "Claude Desktop", "Splunk"],
 }
 ```
 
@@ -40,10 +40,12 @@ const stack = {
 
 | project | description | stack |
 |---------|-------------|-------|
-| **[kunalrbhatia.dev](https://kunalrbhatia.dev)** | Personal portfolio — terminal themed | React, Nginx, Oracle Cloud |
-| **Snap Chat Track** | Telegram calorie tracker for dietician clients | n8n, PostgreSQL, Supabase |
-| **[niftyicifalgo](https://github.com/kunalrbhatia/niftyicifalgo)** | An automated, positional trading strategy for Nifty 50 monthly options using Angel One's SmartAPI | Node.js |
-| **[smartapi](https://github.com/kunalrbhatia/smart-api)** | Short straddle strategy for intraday | Node.js, Angel One SmartAPI |
+| **[Snap. Chat. Track.](https://github.com/kunalrbhatia/snap-chat-track)** | AI-powered Telegram nutrition bot; meal logging via text/photo with instant macro estimation | n8n, Gemini AI, Supabase |
+| **[Snap Dashboard](https://github.com/kunalrbhatia/snap-chat-track-dashboard)** | Analytics dashboard for dieticians; member compliance and 14-day calorie trends | Next.js 16, Tailwind v4, Postgres |
+| **[ORB Algo](https://github.com/kunalrbhatia/orb)** | Intraday options strategy for Nifty 50 stocks using Open Range Breakout and OI levels | Node.js, TypeScript, SmartAPI |
+| **[niftyicifalgo](https://github.com/kunalrbhatia/niftyicifalgo)** | Positional Iron Condor strategy for Nifty 50 monthly options with automated adjustments | Node.js, SmartAPI, Telegram |
+| **[smart-api](https://github.com/kunalrbhatia/smart-api)** | Enterprise-grade intraday Short Straddle algorithm for BankNifty with 86% test coverage | Node.js, TypeScript, Docker |
+| **[myportfolio](https://github.com/kunalrbhatia/myportfolio)** | Personal portfolio website with a terminal-inspired aesthetic and dark/light mode support | Vanilla JS, HTML, CSS |
 
 ---
 
